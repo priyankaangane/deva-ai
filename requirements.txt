@@ -1,0 +1,30 @@
+# Python 3.13
+
+# --- App ---
+streamlit==1.52.1
+python-dotenv==1.1.1
+
+# --- Agents / LLM ---
+crewai==0.126.0
+litellm==1.68.0
+openai==1.75.0
+chromadb==1.1.1
+pydantic==2.11.10
+tokenizers==0.21.1
+huggingface-hub==0.36.2
+
+# --- Data ---
+pandas==2.3.3
+numpy==2.3.5
+scikit-learn==1.8.0
+pyarrow==18.1.0
+openpyxl==3.1.5
+scipy==1.18.1
+
+# --- Visualisation ---
+matplotlib==3.10.8
+seaborn==0.13.2
+plotly==6.5.0
+
+# --- Streamlit Cloud (Linux) only: newer SQLite for ChromaDB ---
+pysqlite3-binary; sys_platform == "linux"

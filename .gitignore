@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+cVenv/
+env/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime data
+workspace/
+datasets/
+
+# Editor
+.vscode/

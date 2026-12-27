@@ -1,0 +1,29 @@
+IngestionTask:
+  description: >
+    Inspect the dataset for run_id "{run_id}".
+    Call the Dataset Inspection Tool exactly once with run_id "{run_id}".
+  expected_output: >
+    The tool's dataset summary.
+
+PreprocessingTask:
+  description: >
+    Clean the dataset for run_id "{run_id}".
+    Call the Data Cleaning Tool exactly once with run_id "{run_id}".
+  expected_output: >
+    The tool's cleaning summary.
+
+FeatureEngineeringTask:
+  description: >
+    Prepare features for run_id "{run_id}".
+    Call the Feature Engineering Tool exactly once with run_id "{run_id}".
+  expected_output: >
+    The tool's feature engineering summary.
+
+InsightTask:
+  description: >
+    Call the Analysis Summary Tool exactly once with run_id "{run_id}".
+    It returns report-writing rules followed by the computed DATA as JSON.
+    Follow those rules exactly and write the report.
+  expected_output: >
+    A Markdown business insight report with the headings given in the rules,
+    using only numbers from the DATA.
